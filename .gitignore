@@ -1,13 +1,38 @@
-node_modules
-dist
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
 .DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs
 *.log
-*.lock
-/.vite
-/.idea
-/.vscode
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Vite
+.vite/
+
+# Python (if any)
 venv/
 __pycache__/
-.env
 *.pyc
+
+# OS
+.DS_Store
+Thumbs.db
 
