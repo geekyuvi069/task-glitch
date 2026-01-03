@@ -117,9 +117,8 @@ Or check `BUG_VERIFICATION_CHECKLIST.md` for manual verification steps.
 
 [Add your license here]
 
-## 👤 Author
-
-[Add your name/contact here]
+live demo of the project :-
+https://yuvraj-kumar-task-glitch.vercel.app/
 
 ---
 
